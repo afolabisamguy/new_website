@@ -39,33 +39,33 @@ import {
 export const navigation = [
   {
     id: "0",
-    title: "Features",
+    title: "How It Works",
     url: "#features",
   },
   {
     id: "1",
-    title: "Pricing",
+    title: "For Tenants",
     url: "#pricing",
   },
   {
     id: "2",
-    title: "How to use",
+    title: "For Landlords",
     url: "#how-to-use",
   },
   {
     id: "3",
-    title: "Roadmap",
+    title: "About",
     url: "#roadmap",
   },
   {
     id: "4",
-    title: "New account",
+    title: "Contact",
     url: "#signup",
     onlyMobile: true,
   },
   {
     id: "5",
-    title: "Sign in",
+    title: "Download",
     url: "#login",
     onlyMobile: true,
   },
@@ -128,21 +128,21 @@ export const roadmap = [
 ];
 
 export const collabText =
-  "With smart automation and top-notch security, it's the perfect solution for teams looking to work smarter.";
+  "Skip the stress of high agent fees. With trust, security, and transparency, MyAgent connects you directly to verified landlords and tenants.";
 
 export const collabContent = [
   {
     id: "0",
-    title: "Seamless Integration",
+    title: "Zero Agent Fees",
     text: collabText,
   },
   {
     id: "1",
-    title: "Smart Automation",
+    title: "Verified Listings",
   },
   {
     id: "2",
-    title: "Top-notch Security",
+    title: "Secure Transactions",
   },
 ];
 
@@ -244,16 +244,16 @@ export const pricing = [
 export const benefits = [
   {
     id: "0",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "No Agent Commission",
+    text: "Save thousands in agent fees. Connect directly with landlords and keep your money.",
     backgroundUrl: "./src/assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Verified Listings Only",
+    text: "Every property is verified by our team. No fake listings, no fraudulent landlords.",
     backgroundUrl: "./src/assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -261,16 +261,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Connect everywhere",
-    text: "Connect with the AI chatbot from anywhere, on any device, making it more accessible and convenient.",
+    title: "Secure Communication",
+    text: "Chat safely with landlords through our platform with in-built call features.",
     backgroundUrl: "./src/assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Fast responding",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Payment Protection",
+    text: "Secure escrow system ensures your money is safe until you move in.",
     backgroundUrl: "./src/assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -278,16 +278,68 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Fast Support",
+    text: "Get help when you need it with our responsive customer support team.",
     backgroundUrl: "./src/assets/benefits/card-5.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "5",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Community Verified",
+    text: "Real reviews from tenants and landlords help you make informed decisions.",
+    backgroundUrl: "./src/assets/benefits/card-6.svg",
+    iconUrl: benefitIcon2,
+    imageUrl: benefitImage2,
+  },
+];
+export const benefits2 = [
+  {
+    id: "0",
+    title: "Quality Tenants",
+    text: "Connect with verified tenants who have gone through our screening process.",
+    backgroundUrl: "./src/assets/benefits/card-1.svg",
+    iconUrl: benefitIcon1,
+    imageUrl: benefitImage2,
+  },
+  {
+    id: "1",
+    title: "Fraud Protection",
+    text: "Our verification system protects you from fraudulent applications and fake documents.",
+    backgroundUrl: "./src/assets/benefits/card-2.svg",
+    iconUrl: benefitIcon2,
+    imageUrl: benefitImage2,
+    light: true,
+  },
+  {
+    id: "2",
+    title: "Market Insights",
+    text: "Get real-time data on rental prices and market trends in your area.",
+    backgroundUrl: "./src/assets/benefits/card-3.svg",
+    iconUrl: benefitIcon3,
+    imageUrl: benefitImage2,
+  },
+  {
+    id: "3",
+    title: "Faster Rentals",
+    text: "List your property and connect with interested tenants within days, not months.",
+    backgroundUrl: "./src/assets/benefits/card-4.svg",
+    iconUrl: benefitIcon4,
+    imageUrl: benefitImage2,
+    light: true,
+  },
+  {
+    id: "4",
+    title: "Easy Management",
+    text: "Simple tools to manage applications, communications, and rental agreements.",
+    backgroundUrl: "./src/assets/benefits/card-5.svg",
+    iconUrl: benefitIcon1,
+    imageUrl: benefitImage2,
+  },
+  {
+    id: "5",
+    title: "Portfolio Growth",
+    text: "Scale your rental business with our landlord dashboard and analytics.",
     backgroundUrl: "./src/assets/benefits/card-6.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
